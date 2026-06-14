@@ -1,0 +1,6 @@
+- `[/]` Create task list
+- `[ ]` Update HTML title and model `<script>` imports
+- `[ ]` Update model loading code to use `mobilenet.load()`
+- `[ ]` Remove `detectFrame` and update `predictWebcam()` logic for classification
+- `[ ]` Update `drawAnnotatedFrame()` to render full frame and text label
+- `[ ]` Create walkthrough.md
